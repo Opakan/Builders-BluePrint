@@ -1,0 +1,6 @@
+{
+  "name": "Builders Blueprint",
+  "description": "Premium cinematic construction company website for Builders Blueprint Company Limited, based in Ogun State, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
